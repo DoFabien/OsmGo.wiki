@@ -1,7 +1,7 @@
 ## Carte & navigation
 <p align="center">
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/map-vt.png?raw=true"/>
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/map-ortho.png?raw=true"/>
+  <img src="./assets/map-vt.png?raw=true"/>
+  <img src="./assets/map-ortho.png?raw=true"/>
 </p>
 
 ### Navigation
@@ -17,7 +17,7 @@ Le bouton en haut à gauche permet d'ouvrir le menu. Tout a droite, le contrôle
 
 ### Représentation des objets 
  <p align="center">
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/markers.png?raw=true"/>
+  <img src="./assets/markers.png?raw=true"/>
 </p>
 
 Ces 3 formes de _markers_ référencent respectivement un objet **ponctuel**, **linéaire** ou **surfacique**.
@@ -28,7 +28,7 @@ Dans le cas des lignes et des polygones, ceux ci sont tout de même représenté
 ### Consultation
 Après avoir cliquer sur un _marker_ , une fiche d'information s'ouvre
 <p align="center">
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/fiche.png?raw=true"/>
+  <img src="./assets/fiche.png?raw=true"/>
 </p>
 
 Le nom (_name_) se trouve dans la barre du haut. Quand le nom est absent "_sans nom_" est affiché. 
@@ -49,31 +49,31 @@ La barre de boutons se situant au pied de la page permet de :
 ### Ajout / modification
 
 <p align="center">
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/fiche-update.png?raw=true"/>
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/fiche-raw.png?raw=true"/>
+  <img src="./assets/fiche-update.png?raw=true"/>
+  <img src="./assets/fiche-raw.png?raw=true"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/select-primary-tag-velo.png?raw=true"/>
+  <img src="./assets/select-primary-tag-velo.png?raw=true"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/fiche-modif-select.png?raw=true"/>
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/list-type-cuisine.png?raw=true"/>
+  <img src="./assets/fiche-modif-select.png?raw=true"/>
+  <img src="./assets/list-type-cuisine.png?raw=true"/>
 </p>
 
 ## Suivi et envoi des modifications
 <p align="center">
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/map-modif.png"/>
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/send-data.png?raw=true"/>
+  <img src="./assets/map-modif.png"/>
+  <img src="./assets/send-data.png?raw=true"/>
 </p>
 
 ## Paramètres
 
 <p align="center">
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/menu.png?raw=true/>
+  <img src="./assets/menu.png?raw=true/>
 </p>
 <p align="center">
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/params.png?raw=true"/>
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/param-2.png?raw=true"/>
+  <img src="./assets/params.png?raw=true"/>
+  <img src="./assets/param-2.png?raw=true"/>
 </p>
