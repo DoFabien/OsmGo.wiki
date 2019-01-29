@@ -4,6 +4,14 @@
   <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/map-ortho.png?raw=true"/>
 </p>
 
+### Représentation des objets 
+ <p align="center">
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/markers.png?raw=true"/>
+</p>
+
+Ces 3 formes de markers référencent respectivement un objet **ponctuel**, **linéaire** ou **surfacique**
+
+
 ##### Les 4 boutons du bas
 1. Afficher/ cacher l'imagerie arienne 
 2. Télécharger et afficher les données de la zone
@@ -14,7 +22,6 @@
 
 <p align="center">
   <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/fiche.png?raw=true"/>
- 
 </p>
 
 ### Ajout / modification
