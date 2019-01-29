@@ -1,7 +1,7 @@
 ## Carte & navigation
 <p align="center">
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/map-vt.png?raw=true"/>
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/map-ortho.png?raw=true"/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/map-vt.png?raw=true"/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/map-ortho.png?raw=true"/>
 </p>
 
 ##### Les 4 boutons du bas
@@ -13,38 +13,38 @@
 ### Consultation
 
 <p align="center">
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/fiche.png?raw=true"/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/fiche.png?raw=true"/>
  
 </p>
 
 ### Ajout / modification
 
 <p align="center">
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/fiche-update.png?raw=true"/>
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/fiche-raw.png?raw=true"/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/fiche-update.png?raw=true"/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/fiche-raw.png?raw=true"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/select-primary-tag-velo.png?raw=true"/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/select-primary-tag-velo.png?raw=true"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/fiche-modif-select.png?raw=true"/>
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/list-type-cuisine.png?raw=true"/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/fiche-modif-select.png?raw=true"/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/list-type-cuisine.png?raw=true"/>
 </p>
 
 ## Suivi et envoi des modifications
 <p align="center">
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/map-modif.png"/>
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/send-data.png?raw=true"/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/map-modif.png"/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/send-data.png?raw=true"/>
 </p>
 
 ## Paramètres
 
 <p align="center">
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/menu.png?raw=true/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/menu.png?raw=true/>
 </p>
 <p align="center">
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/params.png?raw=true"/>
-  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/param-2.png?raw=true"/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/params.png?raw=true"/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/_resized/param-2.png?raw=true"/>
 </p>
