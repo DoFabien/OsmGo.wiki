@@ -1,34 +1,50 @@
-### Carte
+## Carte & navigation
+<p align="center">
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/map-vt.png?raw=true"/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/map-ortho.png?raw=true"/>
+</p>
 
-![map-vt](https://github.com/DoFabien/OsmGo/blob/master/doc/img/map-vt.png?raw=true)
+##### Les 4 boutons du bas
+1. Afficher/ cacher l'imagerie arienne 
+2. Télécharger et afficher les données de la zone
+3. Ajouter un nouvel objet
+4. Recentrer la vue sur ma position
+## Fiche
+### Consultation
 
-![map-ortho](https://github.com/DoFabien/OsmGo/blob/master/doc/img/map-ortho.png?raw=true)
+<p align="center">
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/fiche.png?raw=true"/>
+ 
+</p>
 
-### Fiche
-#### Consultation
+### Ajout / modification
 
-![fiche-read](https://github.com/DoFabien/OsmGo/blob/master/doc/img/fiche.png?raw=true)
+<p align="center">
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/fiche-update.png?raw=true"/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/fiche-raw.png?raw=true"/>
+</p>
 
-![fiche-raw](https://github.com/DoFabien/OsmGo/blob/master/doc/img/fiche-raw.png?raw=true)
+<p align="center">
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/select-primary-tag-velo.png?raw=true"/>
+</p>
 
-#### Ajout / modification
+<p align="center">
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/fiche-modif-select.png?raw=true"/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/list-type-cuisine.png?raw=true"/>
+</p>
 
-![fiche-update](https://github.com/DoFabien/OsmGo/blob/master/doc/img/fiche-update.png?raw=true)
+## Suivi et envoi des modifications
+<p align="center">
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/map-modif.png"/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/send-data.png?raw=true"/>
+</p>
 
-![fiche-add-select](https://github.com/DoFabien/OsmGo/blob/master/doc/img/fiche-modif-select.png?raw=true)
+## Paramètres
 
-![select-primary-tag](https://github.com/DoFabien/OsmGo/blob/master/doc/img/select-primary-tag-velo.png?raw=true)
-
-![liste-type-cuisine](https://github.com/DoFabien/OsmGo/blob/master/doc/img/list-type-cuisine.png?raw=true)
-
-### Suivi et envoi des modifications
-![map-modif](https://github.com/DoFabien/OsmGo/blob/master/doc/img/map-modif.png)
-
-![send-data](https://github.com/DoFabien/OsmGo/blob/master/doc/img/send-data.png?raw=true)
-
-### Paramètres
-![menu](https://github.com/DoFabien/OsmGo/blob/master/doc/img/menu.png?raw=true)
-
-![param1](https://github.com/DoFabien/OsmGo/blob/master/doc/img/params.png?raw=true)
-
-![param2](https://github.com/DoFabien/OsmGo/blob/master/doc/img/param-2.png?raw=true)
+<p align="center">
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/menu.png?raw=true/>
+</p>
+<p align="center">
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/params.png?raw=true"/>
+  <img src="https://github.com/DoFabien/OsmGo/blob/master/doc/img/param-2.png?raw=true"/>
+</p>
