@@ -24,6 +24,17 @@ Ces 3 formes de _markers_ référencent respectivement un objet **ponctuel**, **
 
 Dans le cas des lignes et des polygones, ceux ci sont tout de même représentés mais l'interaction ne se fait qu'en cliquant sur le _marker_ qui le représente.
 
+### Le menu
+<p align="center">
+  <img src="./assets/menu.png?raw=true/">
+</p>
+Le menu permet de : 
+
+1. Accéder aux paramètres
+2. Consulter le "A propos" (version de l'app, etc)
+3. Se connecter / déconnecter à OSM
+4. Supprimer les données qui ont été chargée. Il ne faut pas hésiter à le faire car, s'il y en a trop, cela peut ralentir l'app.
+
 ## Fiche
 ### Consultation
 Après avoir cliquer sur un _marker_ , une fiche d'information s'ouvre
@@ -70,9 +81,7 @@ La barre de boutons se situant au pied de la page permet de :
 
 ## Paramètres
 
-<p align="center">
-  <img src="./assets/menu.png?raw=true/>
-</p>
+
 <p align="center">
   <img src="./assets/params.png?raw=true"/>
   <img src="./assets/param-2.png?raw=true"/>
