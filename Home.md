@@ -1,4 +1,5 @@
-## Carte & navigation
+## Map & Navigation
+
 <p align="center">
   <img src="./assets/map-vt.png?raw=true"/>
   <img src="./assets/map-ortho.png?raw=true"/>
@@ -6,58 +7,62 @@
 
 ### Navigation
 
-##### Les 4 boutons du bas
-1. Afficher/ cacher l'imagerie arienne 
-2. Télécharger et afficher les données de la zone
-3. Ajouter un nouvel objet
-4. Recentrer la vue sur ma position
+##### Four buttons on the main screen
 
-Le bouton en haut à gauche permet d'ouvrir le menu. Tout a droite, le contrôle permet de zoomer, connaitre l'orientation de la carte et de se réorienter au nord en cliquant sur la flèche.
+1. Select an imgaery
+2. Download data in your area
+3. Add an object
+4. Show your location
 
+On the right upper screen there are three buttons. One is for zooming in and the other for zooming out. The last one toggles the functionality that the top of your screen points always to the geographical north.
 
-### Représentation des objets 
- <p align="center">
+### Three object types
+
+<p align="center">
   <img src="./assets/markers.png?raw=true"/>
 </p>
 
-Ces 3 formes de _markers_ référencent respectivement un objet **ponctuel**, **linéaire** ou **surfacique**.
+Three different looking markers represent the three different objects we have in OpenStreetMap: **Point**, **line** and **area**.
 
-Dans le cas des lignes et des polygones, ceux ci sont tout de même représentés mais l'interaction ne se fait qu'en cliquant sur le _marker_ qui le représente.
+The area inside a polygon is clickable. The borders of the area represent the real objects' border.
 
-### Le menu
+### The menu
+
 <p align="center">
   <img src="./assets/menu.png?raw=true/">
 </p>
-Le menu permet de : 
 
-1. Accéder aux paramètres
-2. Consulter le "A propos" (version de l'app, etc)
-3. Se connecter / déconnecter à OSM
-4. Supprimer les données qui ont été chargée. Il ne faut pas hésiter à le faire car, s'il y en a trop, cela peut ralentir l'app.
+In the menu you have following options:
 
-## Fiche
-### Consultation
-Après avoir cliquer sur un _marker_ , une fiche d'information s'ouvre
+1. Tweak settings
+2. About the map (version etc.)
+3. Connect / Disconnect with your OpenStreetMap account
+4. Delete the data you've downloaded before.
+5. Close the app
+
+## Details
+
+### POI View
+
+A click of a marker opens the POI view. From here you can view or change tags, add new ones etc.
+
 <p align="center">
   <img src="./assets/fiche.png?raw=true"/>
 </p>
 
-Le nom (_name_) se trouve dans la barre du haut. Quand le nom est absent "_sans nom_" est affiché. 
+This overview of the POI shows the name of the POI, changeset version, who edited last and when. It shows all tags in the OpenStreetMap database for this POI.
 
-Ensuite vient les meta données à savoir l'auteur de la dernière modification, sa date et sa version.
+The buttons there enable you
 
-Pour finir, les attributs de l'objet. Par défaut, ceux ci sont "traduit" si ils se trouvent dans les "_presets_". Il est possible d'afficher les tags "non traduit" en cliquant sur le bouton en haut à droite. 
+1. to switch between a more human readable version of the data (button on the top right of the screen)
 
-La première ligne d’attribut représente toujours la clé principale (ex : shop=bakery, ou dans notre cas : amenity=bicycle_parking)
+2. to close the POI view
 
-La barre de boutons se situant au pied de la page permet de : 
-1. Fermer la fiche
-2. Entrer en mode modification
-3. Annuler ma modification / création (uniquement si l'objet à été modifié)
-4. Ajouter le tag survey_date=#la date du jour# ( uniquement si l'objet n'a pas été modifié) 
+3. to go into editing mode
 
+4. This let you add the "survey_data" tag to let other mappers know that this POI has been checked at `<timestamp>`
 
-### Ajout / modification
+### POI modification screen
 
 <p align="center">
   <img src="./assets/fiche-update.png?raw=true"/>
@@ -73,14 +78,14 @@ La barre de boutons se situant au pied de la page permet de :
   <img src="./assets/list-type-cuisine.png?raw=true"/>
 </p>
 
-## Suivi et envoi des modifications
+## Upload your modifications as a changeset
+
 <p align="center">
   <img src="./assets/map-modif.png"/>
   <img src="./assets/send-data.png?raw=true"/>
 </p>
 
-## Paramètres
-
+## Settings
 
 <p align="center">
   <img src="./assets/params.png?raw=true"/>
