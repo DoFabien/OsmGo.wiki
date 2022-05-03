@@ -9,7 +9,7 @@
 
 ##### Four buttons on the main screen
 
-1. Select an imgaery
+1. Select an imagery
 2. Download data in your area
 3. Add an object
 4. Show your location
